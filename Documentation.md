@@ -14,6 +14,9 @@ The addon imports GPS tracks from a file in the GPX format (_.gpx_) as a sequenc
 * If _Ignore existing georeferencing_ checkbox is checked, existing [[georeferencing | Georeferenced-Blender-Scene]] is ignored and a new one is made
 * Uncheck _Use elevation for z-coordinate_ to ignore elevation from the track and make the imported track flat
 
+### Custom map projections
+To use a custom map projection defined by a SRID (e.g. _EPSG:3857_) or by PROJ.4 parameters (e.g. _+proj=tmerc +a=6378137 +b=6378137 +lat_0=55.752 +lon_0=37.618 +k_0=1 +x_0=0 +y_0=0 +units=m_) install and activate the [bpyproj](https://github.com/JeremyBYU/bpyproj/releases/download/v1.0.3/bpyproj.zip) addon. Extra GUI fields will appear at the left of the GPX file selection dialog. To return the default _blender-osm_ projection simply deactivate the _bpyproj_ addon. See the _bpyproj_ [documentation](https://github.com/JeremyBYU/bpyproj/blob/master/README.md) for additional details.
+
 
 ## Donations
 If you find the addon useful, please consider making a donation:
